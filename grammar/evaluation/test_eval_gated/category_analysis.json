@@ -1,0 +1,541 @@
+{
+  "per_category": {
+    "M:ADJ": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.2,
+      "f05": 0.5556
+    },
+    "M:ADV": {
+      "tp": 3,
+      "fp": 4,
+      "fn": 15,
+      "precision": 0.4286,
+      "recall": 0.1667,
+      "f05": 0.3261
+    },
+    "M:CONJ": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f05": 0.0
+    },
+    "M:DET": {
+      "tp": 91,
+      "fp": 61,
+      "fn": 93,
+      "precision": 0.5987,
+      "recall": 0.4946,
+      "f05": 0.5745
+    },
+    "M:NOUN": {
+      "tp": 2,
+      "fp": 4,
+      "fn": 13,
+      "precision": 0.3333,
+      "recall": 0.1333,
+      "f05": 0.2564
+    },
+    "M:NOUN:POSS": {
+      "tp": 8,
+      "fp": 1,
+      "fn": 7,
+      "precision": 0.8889,
+      "recall": 0.5333,
+      "f05": 0.7843
+    },
+    "M:OTHER": {
+      "tp": 9,
+      "fp": 13,
+      "fn": 41,
+      "precision": 0.4091,
+      "recall": 0.18,
+      "f05": 0.3261
+    },
+    "M:PART": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "precision": 1.0,
+      "recall": 0.0,
+      "f05": 0.0
+    },
+    "M:PREP": {
+      "tp": 22,
+      "fp": 24,
+      "fn": 60,
+      "precision": 0.4783,
+      "recall": 0.2683,
+      "f05": 0.4135
+    },
+    "M:PRON": {
+      "tp": 15,
+      "fp": 19,
+      "fn": 30,
+      "precision": 0.4412,
+      "recall": 0.3333,
+      "f05": 0.4144
+    },
+    "M:PUNCT": {
+      "tp": 280,
+      "fp": 171,
+      "fn": 197,
+      "precision": 0.6208,
+      "recall": 0.587,
+      "f05": 0.6138
+    },
+    "M:VERB": {
+      "tp": 5,
+      "fp": 7,
+      "fn": 24,
+      "precision": 0.4167,
+      "recall": 0.1724,
+      "f05": 0.3247
+    },
+    "M:VERB:FORM": {
+      "tp": 2,
+      "fp": 5,
+      "fn": 6,
+      "precision": 0.2857,
+      "recall": 0.25,
+      "f05": 0.2778
+    },
+    "M:VERB:TENSE": {
+      "tp": 11,
+      "fp": 9,
+      "fn": 20,
+      "precision": 0.55,
+      "recall": 0.3548,
+      "f05": 0.4955
+    },
+    "R:ADJ": {
+      "tp": 2,
+      "fp": 8,
+      "fn": 47,
+      "precision": 0.2,
+      "recall": 0.0408,
+      "f05": 0.1124
+    },
+    "R:ADJ:FORM": {
+      "tp": 1,
+      "fp": 2,
+      "fn": 8,
+      "precision": 0.3333,
+      "recall": 0.1111,
+      "f05": 0.2381
+    },
+    "R:ADV": {
+      "tp": 5,
+      "fp": 9,
+      "fn": 27,
+      "precision": 0.3571,
+      "recall": 0.1562,
+      "f05": 0.2841
+    },
+    "R:CONJ": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f05": 0.0
+    },
+    "R:CONTR": {
+      "tp": 1,
+      "fp": 3,
+      "fn": 5,
+      "precision": 0.25,
+      "recall": 0.1667,
+      "f05": 0.2273
+    },
+    "R:DET": {
+      "tp": 20,
+      "fp": 18,
+      "fn": 68,
+      "precision": 0.5263,
+      "recall": 0.2273,
+      "f05": 0.4167
+    },
+    "R:MORPH": {
+      "tp": 21,
+      "fp": 16,
+      "fn": 45,
+      "precision": 0.5676,
+      "recall": 0.3182,
+      "f05": 0.4907
+    },
+    "R:NOUN": {
+      "tp": 18,
+      "fp": 27,
+      "fn": 119,
+      "precision": 0.4,
+      "recall": 0.1314,
+      "f05": 0.2839
+    },
+    "R:NOUN:INFL": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.7143,
+      "f05": 0.9259
+    },
+    "R:NOUN:NUM": {
+      "tp": 54,
+      "fp": 39,
+      "fn": 89,
+      "precision": 0.5806,
+      "recall": 0.3776,
+      "f05": 0.5243
+    },
+    "R:NOUN:POSS": {
+      "tp": 3,
+      "fp": 2,
+      "fn": 2,
+      "precision": 0.6,
+      "recall": 0.6,
+      "f05": 0.6
+    },
+    "R:ORTH": {
+      "tp": 96,
+      "fp": 40,
+      "fn": 95,
+      "precision": 0.7059,
+      "recall": 0.5026,
+      "f05": 0.6531
+    },
+    "R:OTHER": {
+      "tp": 27,
+      "fp": 81,
+      "fn": 366,
+      "precision": 0.25,
+      "recall": 0.0687,
+      "f05": 0.1636
+    },
+    "R:PART": {
+      "tp": 5,
+      "fp": 2,
+      "fn": 23,
+      "precision": 0.7143,
+      "recall": 0.1786,
+      "f05": 0.4464
+    },
+    "R:PREP": {
+      "tp": 80,
+      "fp": 64,
+      "fn": 173,
+      "precision": 0.5556,
+      "recall": 0.3162,
+      "f05": 0.4825
+    },
+    "R:PRON": {
+      "tp": 5,
+      "fp": 7,
+      "fn": 39,
+      "precision": 0.4167,
+      "recall": 0.1136,
+      "f05": 0.2717
+    },
+    "R:PUNCT": {
+      "tp": 68,
+      "fp": 54,
+      "fn": 59,
+      "precision": 0.5574,
+      "recall": 0.5354,
+      "f05": 0.5528
+    },
+    "R:SPELL": {
+      "tp": 42,
+      "fp": 26,
+      "fn": 107,
+      "precision": 0.6176,
+      "recall": 0.2819,
+      "f05": 0.4988
+    },
+    "R:VERB": {
+      "tp": 18,
+      "fp": 30,
+      "fn": 148,
+      "precision": 0.375,
+      "recall": 0.1084,
+      "f05": 0.2514
+    },
+    "R:VERB:FORM": {
+      "tp": 57,
+      "fp": 31,
+      "fn": 50,
+      "precision": 0.6477,
+      "recall": 0.5327,
+      "f05": 0.6209
+    },
+    "R:VERB:INFL": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f05": 0.8333
+    },
+    "R:VERB:SVA": {
+      "tp": 57,
+      "fp": 22,
+      "fn": 22,
+      "precision": 0.7215,
+      "recall": 0.7215,
+      "f05": 0.7215
+    },
+    "R:VERB:TENSE": {
+      "tp": 51,
+      "fp": 32,
+      "fn": 119,
+      "precision": 0.6145,
+      "recall": 0.3,
+      "f05": 0.508
+    },
+    "R:WO": {
+      "tp": 9,
+      "fp": 18,
+      "fn": 42,
+      "precision": 0.3333,
+      "recall": 0.1765,
+      "f05": 0.283
+    },
+    "U:ADJ": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f05": 0.5
+    },
+    "U:ADV": {
+      "tp": 1,
+      "fp": 4,
+      "fn": 13,
+      "precision": 0.2,
+      "recall": 0.0714,
+      "f05": 0.1471
+    },
+    "U:CONJ": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f05": 0.625
+    },
+    "U:CONTR": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.5,
+      "recall": 0.3333,
+      "f05": 0.4545
+    },
+    "U:DET": {
+      "tp": 49,
+      "fp": 35,
+      "fn": 78,
+      "precision": 0.5833,
+      "recall": 0.3858,
+      "f05": 0.5292
+    },
+    "U:NOUN": {
+      "tp": 5,
+      "fp": 5,
+      "fn": 15,
+      "precision": 0.5,
+      "recall": 0.25,
+      "f05": 0.4167
+    },
+    "U:NOUN:POSS": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f05": 1.0
+    },
+    "U:OTHER": {
+      "tp": 1,
+      "fp": 10,
+      "fn": 24,
+      "precision": 0.0909,
+      "recall": 0.04,
+      "f05": 0.0725
+    },
+    "U:PART": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f05": 0.0
+    },
+    "U:PREP": {
+      "tp": 21,
+      "fp": 18,
+      "fn": 34,
+      "precision": 0.5385,
+      "recall": 0.3818,
+      "f05": 0.4976
+    },
+    "U:PRON": {
+      "tp": 3,
+      "fp": 2,
+      "fn": 10,
+      "precision": 0.6,
+      "recall": 0.2308,
+      "f05": 0.4545
+    },
+    "U:PUNCT": {
+      "tp": 11,
+      "fp": 7,
+      "fn": 41,
+      "precision": 0.6111,
+      "recall": 0.2115,
+      "f05": 0.4435
+    },
+    "U:VERB": {
+      "tp": 4,
+      "fp": 6,
+      "fn": 10,
+      "precision": 0.4,
+      "recall": 0.2857,
+      "f05": 0.3704
+    },
+    "U:VERB:FORM": {
+      "tp": 1,
+      "fp": 2,
+      "fn": 7,
+      "precision": 0.3333,
+      "recall": 0.125,
+      "f05": 0.25
+    },
+    "U:VERB:TENSE": {
+      "tp": 6,
+      "fp": 7,
+      "fn": 24,
+      "precision": 0.4615,
+      "recall": 0.2,
+      "f05": 0.3659
+    }
+  },
+  "aggregated": {
+    "word_choice": {
+      "tp": 204,
+      "fp": 288,
+      "fn": 1104,
+      "precision": 0.4146,
+      "recall": 0.156,
+      "f05": 0.3114
+    },
+    "articles": {
+      "tp": 160,
+      "fp": 114,
+      "fn": 239,
+      "precision": 0.5839,
+      "recall": 0.401,
+      "f05": 0.5351
+    },
+    "prepositions": {
+      "tp": 123,
+      "fp": 106,
+      "fn": 267,
+      "precision": 0.5371,
+      "recall": 0.3154,
+      "f05": 0.4709
+    },
+    "punctuation": {
+      "tp": 368,
+      "fp": 250,
+      "fn": 339,
+      "precision": 0.5955,
+      "recall": 0.5205,
+      "f05": 0.5788
+    },
+    "verb_tense": {
+      "tp": 187,
+      "fp": 108,
+      "fn": 250,
+      "precision": 0.6339,
+      "recall": 0.4279,
+      "f05": 0.5782
+    },
+    "other": {
+      "tp": 22,
+      "fp": 18,
+      "fn": 53,
+      "precision": 0.55,
+      "recall": 0.2933,
+      "f05": 0.4681
+    },
+    "spelling": {
+      "tp": 138,
+      "fp": 66,
+      "fn": 202,
+      "precision": 0.6765,
+      "recall": 0.4059,
+      "f05": 0.5969
+    }
+  },
+  "category_mapping": {
+    "M:ADJ": "word_choice",
+    "M:ADV": "word_choice",
+    "M:CONJ": "word_choice",
+    "M:DET": "articles",
+    "M:NOUN": "word_choice",
+    "M:NOUN:POSS": "word_choice",
+    "M:OTHER": "word_choice",
+    "M:PART": "word_choice",
+    "M:PREP": "prepositions",
+    "M:PRON": "word_choice",
+    "M:PUNCT": "punctuation",
+    "M:VERB": "word_choice",
+    "M:VERB:FORM": "verb_tense",
+    "M:VERB:TENSE": "verb_tense",
+    "R:ADJ": "word_choice",
+    "R:ADJ:FORM": "other",
+    "R:ADV": "word_choice",
+    "R:CONJ": "word_choice",
+    "R:CONTR": "word_choice",
+    "R:DET": "articles",
+    "R:MORPH": "other",
+    "R:NOUN": "word_choice",
+    "R:NOUN:INFL": "word_choice",
+    "R:NOUN:NUM": "word_choice",
+    "R:NOUN:POSS": "word_choice",
+    "R:ORTH": "spelling",
+    "R:OTHER": "word_choice",
+    "R:PART": "word_choice",
+    "R:PREP": "prepositions",
+    "R:PRON": "word_choice",
+    "R:PUNCT": "punctuation",
+    "R:SPELL": "spelling",
+    "R:VERB": "word_choice",
+    "R:VERB:FORM": "verb_tense",
+    "R:VERB:INFL": "verb_tense",
+    "R:VERB:SVA": "verb_tense",
+    "R:VERB:TENSE": "verb_tense",
+    "R:WO": "punctuation",
+    "U:ADJ": "word_choice",
+    "U:ADV": "word_choice",
+    "U:CONJ": "word_choice",
+    "U:CONTR": "word_choice",
+    "U:DET": "articles",
+    "U:NOUN": "word_choice",
+    "U:NOUN:POSS": "word_choice",
+    "U:OTHER": "word_choice",
+    "U:PART": "word_choice",
+    "U:PREP": "prepositions",
+    "U:PRON": "word_choice",
+    "U:PUNCT": "punctuation",
+    "U:VERB": "word_choice",
+    "U:VERB:FORM": "verb_tense",
+    "U:VERB:TENSE": "verb_tense"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "model_path": "C:\\Users\\huynh\\Documents\\english-model\\grammar\\models\\t5-small-bea5",
+  "device": "cpu",
+  "model_load_time_s": 1.15,
+  "n_requests": 30,
+  "n_warmup": 3,
+  "p50_latency_ms": 355.94,
+  "p95_latency_ms": 610.88,
+  "p99_latency_ms": 1277.3,
+  "mean_latency_ms": 431.78,
+  "min_latency_ms": 238.71,
+  "max_latency_ms": 1515.33,
+  "throughput_rps": 2.32,
+  "ram_mb": 963.0,
+  "vram_mb": null,
+  "model_size_mb": 692.5,
+  "num_beams": 4,
+  "max_input_tokens": 128,
+  "max_new_tokens": 128
+}

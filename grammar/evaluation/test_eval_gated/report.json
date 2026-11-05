@@ -1,0 +1,23 @@
+{
+  "model": "grammar/models/gec-production/checkpoint-10532",
+  "split": "test",
+  "gated": true,
+  "tp": 1202,
+  "fp": 950,
+  "fn": 2454,
+  "precision": 0.5586,
+  "recall": 0.3288,
+  "f05": 0.4901,
+  "total_sentences": 1999,
+  "unchanged_sentences": 938,
+  "changed_sentences": 1061,
+  "unnecessary_corrections": 93,
+  "gate_stats": {
+    "accepted": 1061,
+    "no_change": 927,
+    "length_ratio_exceeded": 1,
+    "change_ratio_exceeded": 5,
+    "all_changes_rejected": 5
+  },
+  "model_load_time_s": 1.353
+}

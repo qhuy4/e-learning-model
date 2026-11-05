@@ -1,0 +1,52 @@
+[
+  {
+    "tp": 1967,
+    "fp": 1652,
+    "fn": 5492,
+    "precision": 0.5435,
+    "recall": 0.2637,
+    "f05": 0.4484,
+    "model": "gec-production",
+    "checkpoint": "checkpoint-2633"
+  },
+  {
+    "tp": 2268,
+    "fp": 2005,
+    "fn": 5191,
+    "precision": 0.5308,
+    "recall": 0.3041,
+    "f05": 0.4619,
+    "model": "gec-production",
+    "checkpoint": "checkpoint-5266"
+  },
+  {
+    "tp": 2304,
+    "fp": 1981,
+    "fn": 5155,
+    "precision": 0.5377,
+    "recall": 0.3089,
+    "f05": 0.4683,
+    "model": "gec-production",
+    "checkpoint": "checkpoint-7899"
+  },
+  {
+    "tp": 2370,
+    "fp": 2040,
+    "fn": 5089,
+    "precision": 0.5374,
+    "recall": 0.3177,
+    "f05": 0.4721,
+    "model": "gec-production",
+    "checkpoint": "checkpoint-10532"
+  },
+  {
+    "tp": 2413,
+    "fp": 2142,
+    "fn": 5046,
+    "precision": 0.5297,
+    "recall": 0.3235,
+    "f05": 0.4698,
+    "model": "gec-production",
+    "checkpoint": "checkpoint-13165"
+  }
+]

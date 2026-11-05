@@ -1,0 +1,42 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Model checkpoints
+**/checkpoint-*/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+pytorch_model.bin
+
+# Training outputs
+**/wandb/
+**/runs/
+*.log
+# Vocabulary raw datasets
+vocabulary/data/raw/sentences.tar.bz2
+vocabulary/data/raw/sentences.csv
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Model checkpoints
+**/checkpoint-*/
+*.safetensors
+*.pt
+*.pth

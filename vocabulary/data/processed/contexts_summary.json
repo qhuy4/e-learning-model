@@ -1,0 +1,35 @@
+{
+  "k_train": 6,
+  "k_eval": 4,
+  "multi_label_lemmas": 667,
+  "scanned_sentences": 2071826,
+  "splits": {
+    "train": {
+      "rows": 7990,
+      "rows_with_context": 7705,
+      "examples": 44351,
+      "corpus_mix": {
+        "gec": 13631,
+        "tatoeba": 30435
+      }
+    },
+    "dev": {
+      "rows": 999,
+      "rows_with_context": 962,
+      "examples": 3783,
+      "corpus_mix": {
+        "gec": 1237,
+        "tatoeba": 2509
+      }
+    },
+    "test": {
+      "rows": 994,
+      "rows_with_context": 961,
+      "examples": 3749,
+      "corpus_mix": {
+        "gec": 1243,
+        "tatoeba": 2473
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "model_path": "C:\\Users\\huynh\\Documents\\english-model\\grammar\\models\\gec-production\\checkpoint-10532",
+  "device": "cpu",
+  "model_load_time_s": 1.043,
+  "n_requests": 100,
+  "n_warmup": 5,
+  "p50_latency_ms": 322.97,
+  "p95_latency_ms": 470.12,
+  "p99_latency_ms": 485.8,
+  "mean_latency_ms": 349.59,
+  "min_latency_ms": 226.36,
+  "max_latency_ms": 552.69,
+  "throughput_rps": 2.86,
+  "ram_mb": 963.8,
+  "vram_mb": null,
+  "model_size_mb": 230.8,
+  "num_beams": 4,
+  "max_input_tokens": 128,
+  "max_new_tokens": 128
+}

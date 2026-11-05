@@ -1,0 +1,72 @@
+{
+  "model_name": "google-t5/t5-small",
+  "task": "grammatical_error_correction",
+  "architecture": {
+    "model_type": "t5",
+    "d_model": 512,
+    "num_layers": 6,
+    "num_decoder_layers": 6,
+    "num_heads": 8,
+    "num_parameters": "60M (t5-small)",
+    "vocabulary_size": 32128
+  },
+  "tokenizer": {
+    "class": "T5Tokenizer (SentencePiece)",
+    "max_input_length": 128,
+    "max_target_length": 128,
+    "prompt_prefix": "Correct grammatical errors in the following sentence: "
+  },
+  "training_dataset": "grammar/data/processed/train_reduced_balanced.jsonl",
+  "preprocessing": [
+    "M2 parse (parse_m2.py)",
+    "Apply gold edits to build source/target pairs",
+    "Moses detokenization (sacremoses)",
+    "Drop empty-target samples",
+    "Prompt prefix prepend",
+    "Truncation to 128 tokens"
+  ],
+  "training_args": {
+    "learning_rate": 0.0001,
+    "per_device_train_batch_size": 4,
+    "gradient_accumulation_steps": 4,
+    "effective_batch_size": 16,
+    "num_train_epochs": 5,
+    "warmup_steps": 0,
+    "weight_decay": 0.0,
+    "label_smoothing_factor": 0.0,
+    "fp16": true,
+    "seed": 42,
+    "max_grad_norm": 1.0,
+    "eval_strategy": "IntervalStrategy.EPOCH",
+    "save_strategy": "SaveStrategy.EPOCH",
+    "load_best_model_at_end": true,
+    "metric_for_best_model": "eval_loss"
+  },
+  "decoding": {
+    "strategy": "beam_search",
+    "num_beams": 4,
+    "max_new_tokens": 128,
+    "early_stopping": "default (generate)",
+    "no_sampling": true
+  },
+  "checkpoint": "checkpoint-10532",
+  "weights_md5": "140f9f1f5ed05a6450400e105805bbcd",
+  "trainer_state": {
+    "best_metric": 0.26692086458206177,
+    "best_model_checkpoint": "grammar/models/gec-production\\checkpoint-7899",
+    "global_step": 10532
+  },
+  "files": {
+    "config.json": 1616,
+    "generation_config.json": 161,
+    "model.safetensors": 242041896,
+    "optimizer.pt": 484165835,
+    "rng_state.pth": 14645,
+    "scaler.pt": 1383,
+    "scheduler.pt": 1465,
+    "tokenizer.json": 2424069,
+    "tokenizer_config.json": 2510,
+    "trainer_state.json": 41918,
+    "training_args.bin": 5201
+  }
+}

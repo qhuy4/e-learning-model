@@ -1,0 +1,297 @@
+{
+  "base_model": "distilroberta-base",
+  "batch": 32,
+  "epochs": 3,
+  "lr": 2e-05,
+  "warmup": 0.06,
+  "weight_decay": 0.01,
+  "seed": 42,
+  "max_len": 128,
+  "selection": "dev context-mode macro-F1",
+  "best": {
+    "score": 0.4194,
+    "epoch": 2
+  },
+  "log": [
+    {
+      "epoch": 1,
+      "train_loss": 1.2834,
+      "minutes": 38.3,
+      "dev_context": {
+        "n": 3783,
+        "accuracy": 0.4089,
+        "macro_f1": 0.3969,
+        "within_one_level_accuracy": 0.8277,
+        "per_class": {
+          "A1": {
+            "precision": 0.5879,
+            "recall": 0.6219,
+            "f1": 0.6044,
+            "support": 484
+          },
+          "A2": {
+            "precision": 0.3235,
+            "recall": 0.2415,
+            "f1": 0.2765,
+            "support": 588
+          },
+          "B1": {
+            "precision": 0.3715,
+            "recall": 0.4377,
+            "f1": 0.4019,
+            "support": 971
+          },
+          "B2": {
+            "precision": 0.3964,
+            "recall": 0.4644,
+            "f1": 0.4277,
+            "support": 1096
+          },
+          "C1": {
+            "precision": 0.3131,
+            "recall": 0.1836,
+            "f1": 0.2314,
+            "support": 365
+          },
+          "C2": {
+            "precision": 0.5421,
+            "recall": 0.3692,
+            "f1": 0.4392,
+            "support": 279
+          }
+        }
+      },
+      "dev_word_only": {
+        "n": 999,
+        "accuracy": 0.3704,
+        "macro_f1": 0.3533,
+        "within_one_level_accuracy": 0.7568,
+        "per_class": {
+          "A1": {
+            "precision": 0.6122,
+            "recall": 0.4959,
+            "f1": 0.5479,
+            "support": 121
+          },
+          "A2": {
+            "precision": 0.3229,
+            "recall": 0.2109,
+            "f1": 0.2551,
+            "support": 147
+          },
+          "B1": {
+            "precision": 0.3551,
+            "recall": 0.3102,
+            "f1": 0.3312,
+            "support": 245
+          },
+          "B2": {
+            "precision": 0.3671,
+            "recall": 0.4702,
+            "f1": 0.4123,
+            "support": 285
+          },
+          "C1": {
+            "precision": 0.1964,
+            "recall": 0.1038,
+            "f1": 0.1358,
+            "support": 106
+          },
+          "C2": {
+            "precision": 0.3412,
+            "recall": 0.6105,
+            "f1": 0.4377,
+            "support": 95
+          }
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8072,
+      "minutes": 38.63,
+      "dev_context": {
+        "n": 3783,
+        "accuracy": 0.4145,
+        "macro_f1": 0.4194,
+        "within_one_level_accuracy": 0.8179,
+        "per_class": {
+          "A1": {
+            "precision": 0.6004,
+            "recall": 0.5868,
+            "f1": 0.5935,
+            "support": 484
+          },
+          "A2": {
+            "precision": 0.3395,
+            "recall": 0.3418,
+            "f1": 0.3407,
+            "support": 588
+          },
+          "B1": {
+            "precision": 0.3671,
+            "recall": 0.4439,
+            "f1": 0.4019,
+            "support": 971
+          },
+          "B2": {
+            "precision": 0.429,
+            "recall": 0.3996,
+            "f1": 0.4138,
+            "support": 1096
+          },
+          "C1": {
+            "precision": 0.3133,
+            "recall": 0.2849,
+            "f1": 0.2984,
+            "support": 365
+          },
+          "C2": {
+            "precision": 0.5759,
+            "recall": 0.3943,
+            "f1": 0.4681,
+            "support": 279
+          }
+        }
+      },
+      "dev_word_only": {
+        "n": 999,
+        "accuracy": 0.3894,
+        "macro_f1": 0.3915,
+        "within_one_level_accuracy": 0.7828,
+        "per_class": {
+          "A1": {
+            "precision": 0.5913,
+            "recall": 0.562,
+            "f1": 0.5763,
+            "support": 121
+          },
+          "A2": {
+            "precision": 0.3459,
+            "recall": 0.3129,
+            "f1": 0.3286,
+            "support": 147
+          },
+          "B1": {
+            "precision": 0.3608,
+            "recall": 0.3755,
+            "f1": 0.368,
+            "support": 245
+          },
+          "B2": {
+            "precision": 0.3903,
+            "recall": 0.3684,
+            "f1": 0.3791,
+            "support": 285
+          },
+          "C1": {
+            "precision": 0.2625,
+            "recall": 0.1981,
+            "f1": 0.2258,
+            "support": 106
+          },
+          "C2": {
+            "precision": 0.3878,
+            "recall": 0.6,
+            "f1": 0.4711,
+            "support": 95
+          }
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5309,
+      "minutes": 38.45,
+      "dev_context": {
+        "n": 3783,
+        "accuracy": 0.4087,
+        "macro_f1": 0.4153,
+        "within_one_level_accuracy": 0.8258,
+        "per_class": {
+          "A1": {
+            "precision": 0.6017,
+            "recall": 0.5806,
+            "f1": 0.591,
+            "support": 484
+          },
+          "A2": {
+            "precision": 0.3245,
+            "recall": 0.3554,
+            "f1": 0.3393,
+            "support": 588
+          },
+          "B1": {
+            "precision": 0.3503,
+            "recall": 0.4109,
+            "f1": 0.3782,
+            "support": 971
+          },
+          "B2": {
+            "precision": 0.4243,
+            "recall": 0.4142,
+            "f1": 0.4192,
+            "support": 1096
+          },
+          "C1": {
+            "precision": 0.3368,
+            "recall": 0.2658,
+            "f1": 0.2971,
+            "support": 365
+          },
+          "C2": {
+            "precision": 0.6057,
+            "recall": 0.3799,
+            "f1": 0.467,
+            "support": 279
+          }
+        }
+      },
+      "dev_word_only": {
+        "n": 999,
+        "accuracy": 0.3884,
+        "macro_f1": 0.394,
+        "within_one_level_accuracy": 0.7858,
+        "per_class": {
+          "A1": {
+            "precision": 0.6373,
+            "recall": 0.5372,
+            "f1": 0.583,
+            "support": 121
+          },
+          "A2": {
+            "precision": 0.3429,
+            "recall": 0.3265,
+            "f1": 0.3345,
+            "support": 147
+          },
+          "B1": {
+            "precision": 0.3307,
+            "recall": 0.3388,
+            "f1": 0.3347,
+            "support": 245
+          },
+          "B2": {
+            "precision": 0.4007,
+            "recall": 0.4035,
+            "f1": 0.4021,
+            "support": 285
+          },
+          "C1": {
+            "precision": 0.284,
+            "recall": 0.217,
+            "f1": 0.246,
+            "support": 106
+          },
+          "C2": {
+            "precision": 0.3913,
+            "recall": 0.5684,
+            "f1": 0.4635,
+            "support": 95
+          }
+        }
+      }
+    }
+  ],
+  "finished_at": "2026-09-30T10:04:45+00:00"
+}

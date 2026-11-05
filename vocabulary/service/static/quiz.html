@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English Vocabulary Quiz</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+         margin: 0; background: #f4f6f9; color: #1c2733; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; }
+  .sub { color: #5b6b7c; font-size: .92rem; margin-bottom: 20px; }
+  .card { background: #fff; border: 1px solid #dde3ea; border-radius: 10px;
+          padding: 18px; margin-bottom: 14px; }
+  .startbox { display: flex; gap: 10px; flex-wrap: wrap; align-items: end; }
+  label { font-size: .85rem; color: #5b6b7c; display: block; margin-bottom: 4px; }
+  input[type=text] { padding: 9px 12px; border: 1px solid #c6d0da; border-radius: 8px;
+         font-size: 1rem; min-width: 240px; }
+  button { padding: 10px 18px; border: 0; border-radius: 8px; cursor: pointer;
+           font-size: 1rem; background: #1f6feb; color: #fff; }
+  button:disabled { background: #9db4cf; cursor: not-allowed; }
+  .qnum { font-size: .78rem; color: #8797a7; text-transform: uppercase;
+          letter-spacing: .06em; }
+  .qtext { font-size: 1.05rem; margin: 8px 0 12px; line-height: 1.55; }
+  .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .opt { padding: 10px 14px; border: 1.5px solid #cfd8e2; border-radius: 8px;
+         background: #fafbfc; cursor: pointer; font-size: 1rem; text-align: center; }
+  .opt:hover { border-color: #1f6feb; }
+  .opt.sel { border-color: #1f6feb; background: #e8f1fe; font-weight: 600; }
+  .progress { position: sticky; top: 0; background: #f4f6f9; padding: 10px 0;
+              font-size: .88rem; color: #5b6b7c; z-index: 5; }
+  .band { font-size: 2.2rem; font-weight: 700; color: #1f6feb; }
+  table.pb { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: .95rem; }
+  table.pb td, table.pb th { padding: 7px 10px; border-bottom: 1px solid #e6ebf1;
+              text-align: left; }
+  .note { font-size: .85rem; color: #5b6b7c; margin-top: 14px; }
+  .err { color: #c62828; font-size: .9rem; margin-top: 8px; }
+  .bar { background: #e6ebf1; border-radius: 4px; height: 10px; width: 160px;
+         display: inline-block; vertical-align: middle; }
+  .bar > i { display: block; height: 10px; border-radius: 4px; background: #2da44e; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>English Vocabulary Quiz</h1>
+  <div class="sub">30 gap-fill questions · choose the best word for each blank</div>
+
+  <div id="start" class="card">
+    <div class="startbox">
+      <div>
+        <label for="student">Your student code (e.g. class + number)</label>
+        <input type="text" id="student" maxlength="64" placeholder="e.g. A1-042">
+      </div>
+      <button id="startBtn" onclick="startQuiz()">Start quiz</button>
+    </div>
+    <div class="err" id="startErr"></div>
+  </div>
+
+  <div id="quiz" style="display:none">
+    <div class="progress" id="progress"></div>
+    <div id="questions"></div>
+    <button id="submitBtn" onclick="submitQuiz()">Submit answers</button>
+    <div class="err" id="quizErr"></div>
+  </div>
+
+  <div id="result" style="display:none" class="card">
+    <div style="font-size:.85rem;color:#5b6b7c">Your estimated level</div>
+    <div class="band" id="bandOut">—</div>
+    <div id="scoreOut" style="margin-top:6px"></div>
+    <table class="pb" id="pbTable"></table>
+    <div class="note" id="noteOut"></div>
+    <div class="note" id="abilityOut"></div>
+    <button style="margin-top:16px" onclick="location.reload()">Take again</button>
+  </div>
+</div>
+
+<script>
+let form = null;
+const answers = {};
+
+async function startQuiz() {
+  const student = document.getElementById('student').value.trim();
+  if (!student) {
+    document.getElementById('startErr').textContent = 'Please enter your student code.';
+    return;
+  }
+  document.getElementById('startErr').textContent = '';
+  const btn = document.getElementById('startBtn');
+  btn.disabled = true; btn.textContent = 'Loading…';
+  try {
+    const r = await fetch('/form');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    form = await r.json();
+  } catch (e) {
+    document.getElementById('startErr').textContent = 'Could not load the quiz: ' + e.message;
+    btn.disabled = false; btn.textContent = 'Start quiz';
+    return;
+  }
+  document.getElementById('start').style.display = 'none';
+  document.getElementById('quiz').style.display = 'block';
+  renderQuestions();
+  btn.disabled = false; btn.textContent = 'Start quiz';
+}
+
+function renderQuestions() {
+  const box = document.getElementById('questions');
+  box.innerHTML = '';
+  form.items.forEach((it, idx) => {
+    const div = document.createElement('div');
+    div.className = 'card';
+    div.innerHTML =
+      `<div class="qnum">Question ${idx + 1} of ${form.items.length}</div>` +
+      `<div class="qtext">${escapeHtml(it.question)}</div>` +
+      `<div class="opts">` +
+      it.options.map((o, oi) =>
+        `<div class="opt" id="o-${idx}-${oi}" ` +
+        `onclick="selectOpt(${idx}, ${oi})">${escapeHtml(o)}</div>`).join('') +
+      `</div>`;
+    box.appendChild(div);
+  });
+  updateProgress();
+}
+
+function selectOpt(idx, oi) {
+  answers[idx] = oi;
+  form.items[idx].options.forEach((_, k) =>
+    document.getElementById(`o-${idx}-${k}`).classList.toggle('sel', k === oi));
+  updateProgress();
+}
+
+function updateProgress() {
+  const done = Object.keys(answers).length;
+  document.getElementById('progress').textContent =
+    `${done} of ${form.items.length} answered`;
+}
+
+async function submitQuiz() {
+  const student = document.getElementById('student').value.trim();
+  const n = form.items.length;
+  if (Object.keys(answers).length < n) {
+    document.getElementById('quizErr').textContent =
+      `Please answer all ${n} questions (${n - Object.keys(answers).length} left).`;
+    return;
+  }
+  document.getElementById('quizErr').textContent = '';
+  const btn = document.getElementById('submitBtn');
+  btn.disabled = true; btn.textContent = 'Scoring…';
+  const responses = form.items.map((it, idx) =>
+    ({ item_id: it.item_id, answer: it.options[answers[idx]] }));
+  let r;
+  try {
+    r = await fetch('/score', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ student, form_seed: form.form_seed, responses })
+    });
+    if (!r.ok) {
+      const err = await r.json().catch(() => ({}));
+      throw new Error(err.detail || ('HTTP ' + r.status));
+    }
+  } catch (e) {
+    document.getElementById('quizErr').textContent = 'Submit failed: ' + e.message;
+    btn.disabled = false; btn.textContent = 'Submit answers';
+    return;
+  }
+  showResult(await r.json());
+}
+
+function showResult(res) {
+  document.getElementById('quiz').style.display = 'none';
+  document.getElementById('result').style.display = 'block';
+  document.getElementById('bandOut').textContent = res.band;
+  document.getElementById('scoreOut').textContent =
+    `Score: ${res.raw_score} / ${res.total}`;
+  const rows = res.per_band.map(p => {
+    const pct = p.total ? Math.round(100 * p.correct / p.total) : 0;
+    return `<tr><td>${p.band}</td>` +
+      `<td>${p.correct} / ${p.total}</td>` +
+      `<td><span class="bar"><i style="width:${pct}%"></i></span></td></tr>`;
+  }).join('');
+  document.getElementById('pbTable').innerHTML =
+    '<tr><th>Band</th><th>Correct</th><th></th></tr>' + rows;
+  document.getElementById('noteOut').textContent =
+    (res.calibrated ? 'Calibrated (Rasch): ' : 'Provisional (uncalibrated): ') + res.note;
+  document.getElementById('abilityOut').textContent = res.ability
+    ? `Ability θ = ${res.ability.theta} (SE ${res.ability.se ?? '—'}), ` +
+      `pilot n = ${res.calibration.n_respondents}`
+    : '';
+}
+
+function escapeHtml(s) {
+  return s.replace(/[&<>"']/g, c =>
+    ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+</script>
+</body>
+</html>

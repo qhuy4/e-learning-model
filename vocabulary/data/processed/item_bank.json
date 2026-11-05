@@ -1,0 +1,1483 @@
+{
+  "meta": {
+    "version": "1.0",
+    "created_at": "2026-09-30T10:25:32+00:00",
+    "n_items": 72,
+    "items_per_band": 12,
+    "form_size": 30,
+    "form_rule": "5 random items per band (6 bands)",
+    "band_counts": {
+      "A1": 12,
+      "A2": 12,
+      "B1": 12,
+      "B2": 12,
+      "C1": 12,
+      "C2": 12
+    },
+    "pos_counts": {
+      "verb": 18,
+      "noun": 16,
+      "adjective": 11,
+      "adverb": 10,
+      "preposition": 5,
+      "determiner": 4,
+      "conjunction": 3,
+      "pronoun": 2,
+      "do-verb": 1,
+      "modal auxiliary": 1,
+      "number": 1
+    },
+    "model_agreement_rate": 0.6528,
+    "distractor_rule": "same POS; one from band-1, one from band+1, one from same band (clamped); non-target lemmas preferred",
+    "slot_rule": "target span must equal lemma (base-form slot) so all same-POS options are grammatical Replaced items keep same-POS grammatical options; A1-12 uses a plural surface form.",
+    "seed": 42,
+    "sources": [
+      "CEFR-J v1.5 + Octanove C1/C2 labels",
+      "contexts: Tatoeba EN + GEC train targets",
+      "model: cefr-distilroberta (agreement metadata only)"
+    ],
+    "review": "2026-10-05 item quality review: 11 replaced, 6 revised (report: data/reports/item_bank_review.md); corpus=manual for edited sentences; A1-12 answer is the inflected form 'hours' (lemma 'hour')"
+  },
+  "items": [
+    {
+      "item_id": "A1-01",
+      "cefr": "A1",
+      "lemma": "beach",
+      "pos": "noun",
+      "answer": "beach",
+      "options": [
+        "wish",
+        "beach",
+        "airport",
+        "horse"
+      ],
+      "correct_index": 1,
+      "question": "During the voyage, we disembarked in the Bahamas and CoCo kay, which is a private island belonging to the cruise. We went to the _______ and played so many games.",
+      "context": "During the voyage, we disembarked in the Bahamas and CoCo kay, which is a private island belonging to the cruise. We went to the beach and played so many games.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "A1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "A1-02",
+      "cefr": "A1",
+      "lemma": "like",
+      "pos": "verb",
+      "answer": "like",
+      "options": [
+        "quit",
+        "win",
+        "like",
+        "play"
+      ],
+      "correct_index": 2,
+      "question": "I'd _______ to give advice to everybody not to sit at home and watch TV.",
+      "context": "I'd like to give advice to everybody not to sit at home and watch TV.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "A1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "A1-03",
+      "cefr": "A1",
+      "lemma": "light",
+      "pos": "adjective",
+      "answer": "light",
+      "options": [
+        "light",
+        "first",
+        "warm",
+        "ancient"
+      ],
+      "correct_index": 0,
+      "question": "A fishing _______ wavers under the lee of an island.",
+      "context": "A fishing light wavers under the lee of an island.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "A1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "A1-04",
+      "cefr": "A1",
+      "lemma": "where",
+      "pos": "adverb",
+      "answer": "where",
+      "options": [
+        "where",
+        "here",
+        "either",
+        "better"
+      ],
+      "correct_index": 0,
+      "question": "For this reason, we left with our new friend for Marseilles, _______ there was less traffic.",
+      "context": "For this reason, we left with our new friend for Marseilles, where there was less traffic.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "A1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "A1-05",
+      "cefr": "A1",
+      "lemma": "about",
+      "pos": "preposition",
+      "answer": "about",
+      "options": [
+        "among",
+        "about",
+        "above",
+        "than"
+      ],
+      "correct_index": 1,
+      "question": "But you've never told me _______ this!",
+      "context": "But you've never told me about this!",
+      "corpus": "tatoeba",
+      "split_of_lemma": "dev",
+      "model_pred_band": "A1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "A1-06",
+      "cefr": "A1",
+      "lemma": "every",
+      "pos": "determiner",
+      "answer": "every",
+      "options": [
+        "its",
+        "which",
+        "every",
+        "least"
+      ],
+      "correct_index": 2,
+      "question": "Now I go to the gym and do weight lifting three times a week. Aerobic exercise _______ day and yoga twice a week!",
+      "context": "Now I go to the gym and do weight lifting three times a week. Aerobic exercise every day and yoga twice a week!",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "A1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "A1-07",
+      "cefr": "A1",
+      "lemma": "anybody",
+      "pos": "pronoun",
+      "answer": "anybody",
+      "options": [
+        "all",
+        "both",
+        "anybody",
+        "itself"
+      ],
+      "correct_index": 2,
+      "question": "Besides, since his work is secret, he ca n't let _______, including family and friends, know about it.",
+      "context": "Besides, since his work is secret, he ca n't let anybody, including family and friends, know about it.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "A1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "A1-08",
+      "cefr": "A1",
+      "lemma": "that",
+      "pos": "conjunction",
+      "answer": "that",
+      "options": [
+        "than",
+        "that",
+        "so",
+        "although"
+      ],
+      "correct_index": 1,
+      "question": "_______ person's accent is incoherent to me.",
+      "context": "That person's accent is incoherent to me.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "A1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "A1-09",
+      "cefr": "A1",
+      "lemma": "airport",
+      "pos": "noun",
+      "answer": "airport",
+      "options": [
+        "factory",
+        "airport",
+        "farm",
+        "library"
+      ],
+      "correct_index": 1,
+      "question": "We arrived at the _______ two hours before the flight.",
+      "context": "We arrived at the airport two hours before the flight.",
+      "corpus": "manual",
+      "split_of_lemma": "dev",
+      "model_pred_band": "B1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "A1-10",
+      "cefr": "A1",
+      "lemma": "breakfast",
+      "pos": "noun",
+      "answer": "breakfast",
+      "options": [
+        "lunch",
+        "dinner",
+        "breakfast",
+        "supper"
+      ],
+      "correct_index": 2,
+      "question": "I never skip _______ because it gives me energy for the morning.",
+      "context": "I never skip breakfast because it gives me energy for the morning.",
+      "corpus": "manual",
+      "split_of_lemma": "train",
+      "model_pred_band": "A1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "A1-11",
+      "cefr": "A1",
+      "lemma": "animal",
+      "pos": "noun",
+      "answer": "animal",
+      "options": [
+        "animal",
+        "vegetable",
+        "machine",
+        "colour"
+      ],
+      "correct_index": 0,
+      "question": "A lion is a large wild _______ that lives in Africa.",
+      "context": "A lion is a large wild animal that lives in Africa.",
+      "corpus": "manual",
+      "split_of_lemma": "test",
+      "model_pred_band": "A2",
+      "model_agrees": false
+    },
+    {
+      "item_id": "A1-12",
+      "cefr": "A1",
+      "lemma": "hour",
+      "pos": "noun",
+      "answer": "hours",
+      "options": [
+        "minutes",
+        "days",
+        "weeks",
+        "hours"
+      ],
+      "correct_index": 3,
+      "question": "A day has twenty-four _______.",
+      "context": "A day has twenty-four hours.",
+      "corpus": "manual",
+      "split_of_lemma": "train",
+      "model_pred_band": "A1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "A2-01",
+      "cefr": "A2",
+      "lemma": "astronaut",
+      "pos": "noun",
+      "answer": "astronaut",
+      "options": [
+        "astronaut",
+        "dude",
+        "december",
+        "favor"
+      ],
+      "correct_index": 0,
+      "question": "And so, the _______ launches the escape pod and gets home!",
+      "context": "And so, the astronaut launches the escape pod and gets home!",
+      "corpus": "gec",
+      "split_of_lemma": "test",
+      "model_pred_band": "B2",
+      "model_agrees": false
+    },
+    {
+      "item_id": "A2-02",
+      "cefr": "A2",
+      "lemma": "apologise",
+      "pos": "verb",
+      "answer": "apologise",
+      "options": [
+        "enjoy",
+        "grill",
+        "reveal",
+        "apologise"
+      ],
+      "correct_index": 3,
+      "question": "I won’t forgive you unless you _______ sincerely.",
+      "context": "I won’t forgive you unless you apologise sincerely.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "A2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "A2-03",
+      "cefr": "A2",
+      "lemma": "dizzy",
+      "pos": "adjective",
+      "answer": "dizzy",
+      "options": [
+        "nuclear",
+        "true",
+        "normal",
+        "dizzy"
+      ],
+      "correct_index": 3,
+      "question": "However, I was too _______ to walk straight so that I took a taxi.",
+      "context": "However, I was too dizzy to walk straight so that I took a taxi.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "A1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "A2-04",
+      "cefr": "A2",
+      "lemma": "perfectly",
+      "pos": "adverb",
+      "answer": "perfectly",
+      "options": [
+        "no",
+        "perfectly",
+        "intentionally",
+        "possibly"
+      ],
+      "correct_index": 1,
+      "question": "What you're saying is _______ viable, but I can't shake off my unease.",
+      "context": "What you're saying is perfectly viable, but I can't shake off my unease.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "A2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "A2-05",
+      "cefr": "A2",
+      "lemma": "without",
+      "pos": "preposition",
+      "answer": "without",
+      "options": [
+        "without",
+        "per",
+        "below",
+        "against"
+      ],
+      "correct_index": 0,
+      "question": "A bicycle is for me the best way we can be fit and in a good condition and also create less pollution _______ cars.",
+      "context": "A bicycle is for me the best way we can be fit and in a good condition and also create less pollution without cars.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "A2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "A2-06",
+      "cefr": "A2",
+      "lemma": "several",
+      "pos": "determiner",
+      "answer": "several",
+      "options": [
+        "either",
+        "much",
+        "such",
+        "several"
+      ],
+      "correct_index": 3,
+      "question": "Nowadays, each family has more than 1 car for each person, this is only one of _______ reasons why people use less public transport.",
+      "context": "Nowadays, each family has more than 1 car for each person, this is only one of several reasons why people use less public transport.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "A1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "A2-07",
+      "cefr": "A2",
+      "lemma": "theirs",
+      "pos": "pronoun",
+      "answer": "theirs",
+      "options": [
+        "either",
+        "theirs",
+        "such",
+        "mine"
+      ],
+      "correct_index": 1,
+      "question": "Nowadays, anyone can take a photo from the web and claim it's _______.",
+      "context": "Nowadays, anyone can take a photo from the web and claim it's theirs.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "A1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "A2-08",
+      "cefr": "A2",
+      "lemma": "while",
+      "pos": "conjunction",
+      "answer": "while",
+      "options": [
+        "either",
+        "while",
+        "whether",
+        "but"
+      ],
+      "correct_index": 1,
+      "question": "It carries more people, _______ a private vehicle carries fewer people.",
+      "context": "It carries more people, while a private vehicle carries fewer people.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "B1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "A2-09",
+      "cefr": "A2",
+      "lemma": "achieve",
+      "pos": "verb",
+      "answer": "achieve",
+      "options": [
+        "prevent",
+        "delay",
+        "achieve",
+        "rent"
+      ],
+      "correct_index": 2,
+      "question": "If you work hard enough, you can _______ any goal you set.",
+      "context": "If you work hard enough, you can achieve any goal you set.",
+      "corpus": "manual",
+      "split_of_lemma": "train",
+      "model_pred_band": "A2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "A2-10",
+      "cefr": "A2",
+      "lemma": "done",
+      "pos": "do-verb",
+      "answer": "done",
+      "options": [
+        "did",
+        "do",
+        "does",
+        "done"
+      ],
+      "correct_index": 3,
+      "question": "You must get the job _______ before the deadline.",
+      "context": "You must get the job done before the deadline.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "A1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "A2-11",
+      "cefr": "A2",
+      "lemma": "wander",
+      "pos": "verb",
+      "answer": "wander",
+      "options": [
+        "arrive",
+        "wander",
+        "rent",
+        "deliver"
+      ],
+      "correct_index": 1,
+      "question": "We like to _______ through the old town without any particular plan.",
+      "context": "We like to wander through the old town without any particular plan.",
+      "corpus": "manual",
+      "split_of_lemma": "train",
+      "model_pred_band": "A2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "A2-12",
+      "cefr": "A2",
+      "lemma": "hundred",
+      "pos": "number",
+      "answer": "hundred",
+      "options": [
+        "million",
+        "seven",
+        "hundred",
+        "fifteen"
+      ],
+      "correct_index": 2,
+      "question": "The tower is three _______ and twenty-one meters high.",
+      "context": "The tower is three hundred and twenty-one meters high.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "test",
+      "model_pred_band": "A1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "B1-01",
+      "cefr": "B1",
+      "lemma": "combination",
+      "pos": "noun",
+      "answer": "combination",
+      "options": [
+        "adversity",
+        "motive",
+        "combination",
+        "tip"
+      ],
+      "correct_index": 2,
+      "question": "I think that it is efficient when there is a _______ of traditional education and interactive learning.",
+      "context": "I think that it is efficient when there is a combination of traditional education and interactive learning.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "B1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B1-02",
+      "cefr": "B1",
+      "lemma": "result",
+      "pos": "verb",
+      "answer": "result",
+      "options": [
+        "budget",
+        "patience",
+        "procedure",
+        "result"
+      ],
+      "correct_index": 3,
+      "question": "The new medicine did not have the desired _______.",
+      "context": "The new medicine did not have the desired result.",
+      "corpus": "manual",
+      "split_of_lemma": "train",
+      "model_pred_band": "B1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B1-03",
+      "cefr": "B1",
+      "lemma": "confusing",
+      "pos": "adjective",
+      "answer": "confusing",
+      "options": [
+        "commercial",
+        "confusing",
+        "timeless",
+        "frightened"
+      ],
+      "correct_index": 1,
+      "question": "Another advantage is that students are unencumbered by overcomplicated, _______ metalanguage.",
+      "context": "Another advantage is that students are unencumbered by overcomplicated, confusing metalanguage.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "B1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B1-04",
+      "cefr": "B1",
+      "lemma": "aboard",
+      "pos": "adverb",
+      "answer": "aboard",
+      "options": [
+        "farthest",
+        "aboard",
+        "deep",
+        "culturally"
+      ],
+      "correct_index": 1,
+      "question": "Did you see her go _______ the ship?",
+      "context": "Did you see her go aboard the ship?",
+      "corpus": "manual",
+      "split_of_lemma": "train",
+      "model_pred_band": "C1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "B1-05",
+      "cefr": "B1",
+      "lemma": "according to",
+      "pos": "preposition",
+      "answer": "according to",
+      "options": [
+        "despite",
+        "outside",
+        "following",
+        "according to"
+      ],
+      "correct_index": 3,
+      "question": "_______ the radio, a storm is imminent in the North.",
+      "context": "According to the radio, a storm is imminent in the North.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "B1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B1-06",
+      "cefr": "B1",
+      "lemma": "whichever",
+      "pos": "determiner",
+      "answer": "whichever",
+      "options": [
+        "whichever",
+        "dozen",
+        "whatever",
+        "neither"
+      ],
+      "correct_index": 0,
+      "question": "Ask _______ of the boys you see first.",
+      "context": "Ask whichever of the boys you see first.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "B1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B1-07",
+      "cefr": "B1",
+      "lemma": "reduce",
+      "pos": "verb",
+      "answer": "reduce",
+      "options": [
+        "reduce",
+        "raise",
+        "increase",
+        "announce"
+      ],
+      "correct_index": 0,
+      "question": "Sales have fallen, so the store had to _______ its prices by ten percent.",
+      "context": "Sales have fallen, so the store had to reduce its prices by ten percent.",
+      "corpus": "manual",
+      "split_of_lemma": "train",
+      "model_pred_band": "A2",
+      "model_agrees": false
+    },
+    {
+      "item_id": "B1-08",
+      "cefr": "B1",
+      "lemma": "until",
+      "pos": "conjunction",
+      "answer": "until",
+      "options": [
+        "provided",
+        "until",
+        "as",
+        "considering"
+      ],
+      "correct_index": 1,
+      "question": "And from October to December we practised every day after our study hour _______ eleven \"O\"CLOCK. DAY BY DAY I learnt and finally I played my role well.",
+      "context": "And from October to December we practised every day after our study hour until eleven \"O\"CLOCK. DAY BY DAY I learnt and finally I played my role well.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "A1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "B1-09",
+      "cefr": "B1",
+      "lemma": "announce",
+      "pos": "verb",
+      "answer": "announce",
+      "options": [
+        "abandon",
+        "announce",
+        "purchase",
+        "postpone"
+      ],
+      "correct_index": 1,
+      "question": "The university will _______ the winner of the scholarship on Friday.",
+      "context": "The university will announce the winner of the scholarship on Friday.",
+      "corpus": "manual",
+      "split_of_lemma": "train",
+      "model_pred_band": "B1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B1-10",
+      "cefr": "B1",
+      "lemma": "used to",
+      "pos": "modal auxiliary",
+      "answer": "used to",
+      "options": [
+        "must",
+        "used to",
+        "can",
+        "might"
+      ],
+      "correct_index": 1,
+      "question": "When I _______ spend my vacation in Mecca after doing my Omrah, I visited several places. Among them was a house for teaching the holy book of Quran.",
+      "context": "When I used to spend my vacation in Mecca after doing my Omrah, I visited several places. Among them was a house for teaching the holy book of Quran.",
+      "corpus": "gec",
+      "split_of_lemma": "test",
+      "model_pred_band": "A2",
+      "model_agrees": false
+    },
+    {
+      "item_id": "B1-11",
+      "cefr": "B1",
+      "lemma": "quake",
+      "pos": "noun",
+      "answer": "quake",
+      "options": [
+        "forecast",
+        "anchorage",
+        "quake",
+        "ms"
+      ],
+      "correct_index": 2,
+      "question": "No major damage or injuries are known to have resulted from the _______ measuring 3.0 on the Richter scale.",
+      "context": "No major damage or injuries are known to have resulted from the quake measuring 3.0 on the Richter scale.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "test",
+      "model_pred_band": "A2",
+      "model_agrees": false
+    },
+    {
+      "item_id": "B1-12",
+      "cefr": "B1",
+      "lemma": "vary",
+      "pos": "verb",
+      "answer": "vary",
+      "options": [
+        "invoke",
+        "land",
+        "vary",
+        "tend"
+      ],
+      "correct_index": 2,
+      "question": "These consequences _______. One example would be that students may get lower grades in their exams, or even fail them.",
+      "context": "These consequences vary. One example would be that students may get lower grades in their exams, or even fail them.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "B1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B2-01",
+      "cefr": "B2",
+      "lemma": "motorist",
+      "pos": "noun",
+      "answer": "motorist",
+      "options": [
+        "motorist",
+        "poison",
+        "estimation",
+        "whiskey"
+      ],
+      "correct_index": 0,
+      "question": "Were you involved in the accident as a pedestrian, cyclist, motorcyclist or _______?",
+      "context": "Were you involved in the accident as a pedestrian, cyclist, motorcyclist or motorist?",
+      "corpus": "tatoeba",
+      "split_of_lemma": "test",
+      "model_pred_band": "B1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "B2-02",
+      "cefr": "B2",
+      "lemma": "freak",
+      "pos": "verb",
+      "answer": "freak",
+      "options": [
+        "direct",
+        "threaten",
+        "freak",
+        "pounce"
+      ],
+      "correct_index": 2,
+      "question": "My mother would _______ out if she knew about it.",
+      "context": "My mother would freak out if she knew about it.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "B2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B2-03",
+      "cefr": "B2",
+      "lemma": "intellectual",
+      "pos": "adjective",
+      "answer": "intellectual",
+      "options": [
+        "intellectual",
+        "devastating",
+        "pleasurable",
+        "unchanged"
+      ],
+      "correct_index": 0,
+      "question": "God is a metaphor for that which transcends all levels of _______ thought. It's as simple as that.",
+      "context": "God is a metaphor for that which transcends all levels of intellectual thought. It's as simple as that.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "B2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B2-04",
+      "cefr": "B2",
+      "lemma": "gently",
+      "pos": "adverb",
+      "answer": "gently",
+      "options": [
+        "enviable",
+        "gently",
+        "indoors",
+        "alternatively"
+      ],
+      "correct_index": 1,
+      "question": "She opened her sleepy eyes, smiled _______ and got up from her bed idly.",
+      "context": "She opened her sleepy eyes, smiled gently and got up from her bed idly.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "B1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "B2-05",
+      "cefr": "B2",
+      "lemma": "round",
+      "pos": "preposition",
+      "answer": "round",
+      "options": [
+        "round",
+        "versus",
+        "notwithstanding",
+        "throughout"
+      ],
+      "correct_index": 0,
+      "question": "There were not enough police to go _______ checking every public place.",
+      "context": "There were not enough police to go round checking every public place.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "B2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B2-06",
+      "cefr": "B2",
+      "lemma": "neither",
+      "pos": "determiner",
+      "answer": "neither",
+      "options": [
+        "other",
+        "neither",
+        "either",
+        "most"
+      ],
+      "correct_index": 1,
+      "question": "Maybe one day we will need _______ cars, nor public transport.",
+      "context": "Maybe one day we will need neither cars, nor public transport.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "B2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B2-07",
+      "cefr": "B2",
+      "lemma": "reluctant",
+      "pos": "adjective",
+      "answer": "reluctant",
+      "options": [
+        "willing",
+        "eager",
+        "keen",
+        "reluctant"
+      ],
+      "correct_index": 3,
+      "question": "He was _______ to answer any questions about the scandal.",
+      "context": "He was reluctant to answer any questions about the scandal.",
+      "corpus": "manual",
+      "split_of_lemma": "train",
+      "model_pred_band": "B2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B2-08",
+      "cefr": "B2",
+      "lemma": "implement",
+      "pos": "verb",
+      "answer": "implement",
+      "options": [
+        "postpone",
+        "implement",
+        "purchase",
+        "withdraw"
+      ],
+      "correct_index": 1,
+      "question": "The school will _______ a new uniform policy from September.",
+      "context": "The school will implement a new uniform policy from September.",
+      "corpus": "manual",
+      "split_of_lemma": "train",
+      "model_pred_band": "B2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B2-09",
+      "cefr": "B2",
+      "lemma": "inventor",
+      "pos": "noun",
+      "answer": "inventor",
+      "options": [
+        "duel",
+        "scholar",
+        "inventor",
+        "poetess"
+      ],
+      "correct_index": 2,
+      "question": "We all regard Thomas Edison as a great _______.",
+      "context": "We all regard Thomas Edison as a great inventor.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "B2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B2-10",
+      "cefr": "B2",
+      "lemma": "object",
+      "pos": "verb",
+      "answer": "object",
+      "options": [
+        "cast",
+        "query",
+        "object",
+        "confirm"
+      ],
+      "correct_index": 2,
+      "question": "Several members chose to _______ to the new policy during the meeting.",
+      "context": "Several members chose to object to the new policy during the meeting.",
+      "corpus": "manual",
+      "split_of_lemma": "test",
+      "model_pred_band": "B2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B2-11",
+      "cefr": "B2",
+      "lemma": "remaining",
+      "pos": "adjective",
+      "answer": "remaining",
+      "options": [
+        "remaining",
+        "moderate",
+        "patriotic",
+        "somber"
+      ],
+      "correct_index": 0,
+      "question": "So, resuming what I was saying, I would place two or three bookcases, filling the _______ space this way.",
+      "context": "So, resuming what I was saying, I would place two or three bookcases, filling the remaining space this way.",
+      "corpus": "gec",
+      "split_of_lemma": "dev",
+      "model_pred_band": "B2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "B2-12",
+      "cefr": "B2",
+      "lemma": "reasonably",
+      "pos": "adverb",
+      "answer": "reasonably",
+      "options": [
+        "temporarily",
+        "thereby",
+        "closely",
+        "reasonably"
+      ],
+      "correct_index": 3,
+      "question": "There are two underground floors for parking, which can get a bit crowded in peak seasons, but which are very _______ priced.",
+      "context": "There are two underground floors for parking, which can get a bit crowded in peak seasons, but which are very reasonably priced.",
+      "corpus": "gec",
+      "split_of_lemma": "train",
+      "model_pred_band": "B2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C1-01",
+      "cefr": "C1",
+      "lemma": "concerto",
+      "pos": "noun",
+      "answer": "concerto",
+      "options": [
+        "mixture",
+        "affectation",
+        "concerto",
+        "itinerary"
+      ],
+      "correct_index": 2,
+      "question": "I didn't know Mozart wrote a bassoon _______.",
+      "context": "I didn't know Mozart wrote a bassoon concerto.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C1-02",
+      "cefr": "C1",
+      "lemma": "profess",
+      "pos": "verb",
+      "answer": "profess",
+      "options": [
+        "emulate",
+        "alienate",
+        "nourish",
+        "profess"
+      ],
+      "correct_index": 3,
+      "question": "Fadil wrote Layla a poem to _______ his love.",
+      "context": "Fadil wrote Layla a poem to profess his love.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C1-03",
+      "cefr": "C1",
+      "lemma": "intuitive",
+      "pos": "adjective",
+      "answer": "intuitive",
+      "options": [
+        "hapless",
+        "ruthless",
+        "intuitive",
+        "ornamental"
+      ],
+      "correct_index": 2,
+      "question": "Frequently repeated elaborate lies that seem too out there to be true, still triumph over vastly simpler and more _______ truths.",
+      "context": "Frequently repeated elaborate lies that seem too out there to be true, still triumph over vastly simpler and more intuitive truths.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C1-04",
+      "cefr": "C1",
+      "lemma": "cleanly",
+      "pos": "adverb",
+      "answer": "cleanly",
+      "options": [
+        "underneath",
+        "disparagingly",
+        "cleanly",
+        "domestically"
+      ],
+      "correct_index": 2,
+      "question": "How do you take off the shell of a boiled egg _______? Is there some sort of trick?",
+      "context": "How do you take off the shell of a boiled egg cleanly? Is there some sort of trick?",
+      "corpus": "tatoeba",
+      "split_of_lemma": "dev",
+      "model_pred_band": "B1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "C1-05",
+      "cefr": "C1",
+      "lemma": "cite",
+      "pos": "verb",
+      "answer": "cite",
+      "options": [
+        "comply",
+        "circulate",
+        "cite",
+        "provoke"
+      ],
+      "correct_index": 2,
+      "question": "In his essay, he failed to _______ a single academic source.",
+      "context": "In his essay, he failed to cite a single academic source.",
+      "corpus": "manual",
+      "split_of_lemma": "train",
+      "model_pred_band": "C1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C1-06",
+      "cefr": "C1",
+      "lemma": "terrain",
+      "pos": "noun",
+      "answer": "terrain",
+      "options": [
+        "terrain",
+        "subsidy",
+        "accessibility",
+        "physicality"
+      ],
+      "correct_index": 0,
+      "question": "Pluto's _______ shows remarkable variation including dark/bright regions and smooth/mountainous areas.",
+      "context": "Pluto's terrain shows remarkable variation including dark/bright regions and smooth/mountainous areas.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C1-07",
+      "cefr": "C1",
+      "lemma": "stray",
+      "pos": "verb",
+      "answer": "stray",
+      "options": [
+        "angle",
+        "divorce",
+        "encumber",
+        "stray"
+      ],
+      "correct_index": 3,
+      "question": "Last year there was an incident with a security guard who shot a _______ bullet inside a toilet.",
+      "context": "Last year there was an incident with a security guard who shot a stray bullet inside a toilet.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C1-08",
+      "cefr": "C1",
+      "lemma": "accustomed",
+      "pos": "adjective",
+      "answer": "accustomed",
+      "options": [
+        "latent",
+        "depressive",
+        "verbal",
+        "accustomed"
+      ],
+      "correct_index": 3,
+      "question": "I am not _______ to speaking in public.",
+      "context": "I am not accustomed to speaking in public.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C1-09",
+      "cefr": "C1",
+      "lemma": "ceaselessly",
+      "pos": "adverb",
+      "answer": "ceaselessly",
+      "options": [
+        "previously",
+        "ceaselessly",
+        "magnanimously",
+        "plausibly"
+      ],
+      "correct_index": 1,
+      "question": "The gods had condemned Sisyphus to _______ rolling a rock to the top of a mountain.",
+      "context": "The gods had condemned Sisyphus to ceaselessly rolling a rock to the top of a mountain.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C1-10",
+      "cefr": "C1",
+      "lemma": "amid",
+      "pos": "preposition",
+      "answer": "amid",
+      "options": [
+        "below",
+        "alongside",
+        "amid",
+        "notwithstanding"
+      ],
+      "correct_index": 2,
+      "question": "Suddenly, _______ all the hubbub of the gale, there burst forth the wild scream of a terrified woman.",
+      "context": "Suddenly, amid all the hubbub of the gale, there burst forth the wild scream of a terrified woman.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C2",
+      "model_agrees": false
+    },
+    {
+      "item_id": "C1-11",
+      "cefr": "C1",
+      "lemma": "claustrophobia",
+      "pos": "noun",
+      "answer": "claustrophobia",
+      "options": [
+        "claustrophobia",
+        "circumstance",
+        "clutch",
+        "derelict"
+      ],
+      "correct_index": 0,
+      "question": "Long elevator rides can be uncomfortable for those who suffer from _______.",
+      "context": "Long elevator rides can be uncomfortable for those who suffer from claustrophobia.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C1",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C1-12",
+      "cefr": "C1",
+      "lemma": "batter",
+      "pos": "verb",
+      "answer": "batter",
+      "options": [
+        "brim",
+        "implement",
+        "haggle",
+        "batter"
+      ],
+      "correct_index": 3,
+      "question": "The first _______ up got a base hit.",
+      "context": "The first batter up got a base hit.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "dev",
+      "model_pred_band": "B1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "C2-01",
+      "cefr": "C2",
+      "lemma": "mystique",
+      "pos": "noun",
+      "answer": "mystique",
+      "options": [
+        "library",
+        "pluck",
+        "parasite",
+        "mystique"
+      ],
+      "correct_index": 3,
+      "question": "Westerners opine that there are magic and _______ in sinograms.",
+      "context": "Westerners opine that there are magic and mystique in sinograms.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "C2-02",
+      "cefr": "C2",
+      "lemma": "hypothesize",
+      "pos": "verb",
+      "answer": "hypothesize",
+      "options": [
+        "hypothesize",
+        "allot",
+        "wash",
+        "comprise"
+      ],
+      "correct_index": 0,
+      "question": "Scientists _______ that Europa's hidden ocean is salty, tidal, and causes its ice surface to move, resulting in large fractures that are clearly visible.",
+      "context": "Scientists hypothesize that Europa's hidden ocean is salty, tidal, and causes its ice surface to move, resulting in large fractures that are clearly visible.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C2-03",
+      "cefr": "C2",
+      "lemma": "attuned",
+      "pos": "adjective",
+      "answer": "attuned",
+      "options": [
+        "slow",
+        "nonchalant",
+        "sentimental",
+        "attuned"
+      ],
+      "correct_index": 3,
+      "question": "Ever since the beginning of COVID-19, I am more _______ to my environment.",
+      "context": "Ever since the beginning of COVID-19, I am more attuned to my environment.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "C2-04",
+      "cefr": "C2",
+      "lemma": "verbatim",
+      "pos": "adverb",
+      "answer": "verbatim",
+      "options": [
+        "verbatim",
+        "figuratively",
+        "always",
+        "cynically"
+      ],
+      "correct_index": 0,
+      "question": "For accurate study results questions must be asked _______.",
+      "context": "For accurate study results questions must be asked verbatim.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C2-05",
+      "cefr": "C2",
+      "lemma": "austerity",
+      "pos": "noun",
+      "answer": "austerity",
+      "options": [
+        "austerity",
+        "egalitarian",
+        "ruler",
+        "recess"
+      ],
+      "correct_index": 0,
+      "question": "Parliament approved the _______ measures by a narrow majority.",
+      "context": "Parliament approved the austerity measures by a narrow majority.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C2-06",
+      "cefr": "C2",
+      "lemma": "fabricate",
+      "pos": "verb",
+      "answer": "fabricate",
+      "options": [
+        "fluctuate",
+        "sleep",
+        "alienate",
+        "fabricate"
+      ],
+      "correct_index": 3,
+      "question": "Some like to _______ distinctions between a lady and a woman.",
+      "context": "Some like to fabricate distinctions between a lady and a woman.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C2-07",
+      "cefr": "C2",
+      "lemma": "calorific",
+      "pos": "adjective",
+      "answer": "calorific",
+      "options": [
+        "calorific",
+        "impeccable",
+        "sustainable",
+        "off"
+      ],
+      "correct_index": 0,
+      "question": "I love cured cheeses even though I know they're very _______.",
+      "context": "I love cured cheeses even though I know they're very calorific.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "C2-08",
+      "cefr": "C2",
+      "lemma": "resoundingly",
+      "pos": "adverb",
+      "answer": "resoundingly",
+      "options": [
+        "above",
+        "resoundingly",
+        "enormously",
+        "callously"
+      ],
+      "correct_index": 1,
+      "question": "The Republican Party's culture of terror was _______ rejected on Tuesday.",
+      "context": "The Republican Party's culture of terror was resoundingly rejected on Tuesday.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "test",
+      "model_pred_band": "C1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "C2-09",
+      "cefr": "C2",
+      "lemma": "remittance",
+      "pos": "noun",
+      "answer": "remittance",
+      "options": [
+        "plaque",
+        "acrobatics",
+        "remittance",
+        "technology"
+      ],
+      "correct_index": 2,
+      "question": "How important is _______ to Algeria?",
+      "context": "How important is remittance to Algeria?",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C2-10",
+      "cefr": "C2",
+      "lemma": "reverberate",
+      "pos": "verb",
+      "answer": "reverberate",
+      "options": [
+        "refurbish",
+        "reverberate",
+        "work",
+        "dampen"
+      ],
+      "correct_index": 1,
+      "question": "Yanni heard the voice _______ through the woods.",
+      "context": "Yanni heard the voice reverberate through the woods.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "dev",
+      "model_pred_band": "C2",
+      "model_agrees": true
+    },
+    {
+      "item_id": "C2-11",
+      "cefr": "C2",
+      "lemma": "haphazard",
+      "pos": "adjective",
+      "answer": "haphazard",
+      "options": [
+        "blubbery",
+        "delicious",
+        "haphazard",
+        "agreeable"
+      ],
+      "correct_index": 2,
+      "question": "_______ eating habits caused the castaway's food supply to be quickly depleted.",
+      "context": "Haphazard eating habits caused the castaway's food supply to be quickly depleted.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "test",
+      "model_pred_band": "C1",
+      "model_agrees": false
+    },
+    {
+      "item_id": "C2-12",
+      "cefr": "C2",
+      "lemma": "ostensibly",
+      "pos": "adverb",
+      "answer": "ostensibly",
+      "options": [
+        "impeccably",
+        "sarcastically",
+        "right",
+        "ostensibly"
+      ],
+      "correct_index": 3,
+      "question": "The website is filled with heavily censored depictions of what are _______ violent and pornographic incidents as means of shock value.",
+      "context": "The website is filled with heavily censored depictions of what are ostensibly violent and pornographic incidents as means of shock value.",
+      "corpus": "tatoeba",
+      "split_of_lemma": "train",
+      "model_pred_band": "C1",
+      "model_agrees": false
+    }
+  ]
+}

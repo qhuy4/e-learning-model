@@ -1,0 +1,1112 @@
+{
+  "generated_at": "2026-09-30T07:24:46+00:00",
+  "sources": {
+    "cefrj": "The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from http://www.cefr-j.org/download.html (via github.com/openlanguageprofiles/olp-en-cefrj) on 30/09/2026. Copyright Tono Laboratory at TUFS; free for research and commercial use with acknowledgement.",
+    "octanove": "Octanove Vocabulary Profile C1/C2 (ver 1.0), Octanove Labs, CC BY-SA 4.0 (via github.com/openlanguageprofiles/olp-en-cefrj).",
+    "evp": "English Vocabulary Profile (Cambridge) registration pending — manual signup at englishprofile.org; bulk download availability unconfirmed. Not required for A1-C2 coverage: CEFR-J + Octanove already provide full A1-C2 labels. EVP deferred to Phase 1 sense-level enrichment."
+  },
+  "totals": {
+    "raw_rows_read": 9935,
+    "entries_after_merge": 9983,
+    "unique_lemmas": 8845,
+    "multiword_or_hyphenated_lemmas": 226
+  },
+  "label_distribution": {
+    "A1": 1190,
+    "A2": 1442,
+    "B1": 2481,
+    "B2": 2852,
+    "C1": 1063,
+    "C2": 955
+  },
+  "splits": {
+    "train": {
+      "rows": 7990,
+      "lemmas": 7074,
+      "labels": {
+        "A1": 948,
+        "A2": 1150,
+        "B1": 1997,
+        "B2": 2282,
+        "C1": 848,
+        "C2": 765
+      },
+      "sources": {
+        "cefrj-1.5": 6377,
+        "octanove-c1c2-1.0": 1613
+      }
+    },
+    "dev": {
+      "rows": 999,
+      "lemmas": 881,
+      "labels": {
+        "A1": 121,
+        "A2": 147,
+        "B1": 245,
+        "B2": 285,
+        "C1": 106,
+        "C2": 95
+      },
+      "sources": {
+        "cefrj-1.5": 798,
+        "octanove-c1c2-1.0": 201
+      }
+    },
+    "test": {
+      "rows": 994,
+      "lemmas": 890,
+      "labels": {
+        "A1": 121,
+        "A2": 145,
+        "B1": 239,
+        "B2": 285,
+        "C1": 109,
+        "C2": 95
+      },
+      "sources": {
+        "cefrj-1.5": 790,
+        "octanove-c1c2-1.0": 204
+      }
+    }
+  },
+  "split_method": "lemma-disjoint; groups stratified by dominant label; ratios (0.8, 0.1, 0.1); seed 42",
+  "data_quality": {
+    "missing_rows": 1,
+    "missing_breakdown": {
+      "bad_pos": 1
+    },
+    "missing_examples": [
+      {
+        "reason": "bad_pos",
+        "source": "octanove-c1c2-1.0",
+        "headword": "batter",
+        "pos": "",
+        "cefr": "C1"
+      }
+    ],
+    "duplicate_entries_dropped": 44,
+    "conflicting_labels": 128,
+    "conflict_resolution": "first-wins with source priority (CEFR-J 1.5 before Octanove); all conflicts logged",
+    "conflict_examples": [
+      {
+        "lemma": "march",
+        "pos": "noun",
+        "kept": {
+          "cefr": "A1",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "B1",
+          "source": "cefrj-1.5"
+        }
+      },
+      {
+        "lemma": "complexity",
+        "pos": "noun",
+        "kept": {
+          "cefr": "B2",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "wing",
+        "pos": "noun",
+        "kept": {
+          "cefr": "B1",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "conceive",
+        "pos": "verb",
+        "kept": {
+          "cefr": "B2",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "conceivable",
+        "pos": "adjective",
+        "kept": {
+          "cefr": "B2",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "humble",
+        "pos": "adjective",
+        "kept": {
+          "cefr": "B2",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "cast",
+        "pos": "noun",
+        "kept": {
+          "cefr": "B2",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "cast",
+        "pos": "verb",
+        "kept": {
+          "cefr": "B2",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "cast",
+        "pos": "verb",
+        "kept": {
+          "cefr": "B2",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "tomb",
+        "pos": "noun",
+        "kept": {
+          "cefr": "B2",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "lap",
+        "pos": "noun",
+        "kept": {
+          "cefr": "B2",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "exploit",
+        "pos": "verb",
+        "kept": {
+          "cefr": "B2",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "fit",
+        "pos": "adjective",
+        "kept": {
+          "cefr": "A2",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "drive",
+        "pos": "verb",
+        "kept": {
+          "cefr": "A2",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "drive",
+        "pos": "noun",
+        "kept": {
+          "cefr": "A1",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "pupil",
+        "pos": "noun",
+        "kept": {
+          "cefr": "B1",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "withdrawal",
+        "pos": "noun",
+        "kept": {
+          "cefr": "B2",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "talkative",
+        "pos": "adjective",
+        "kept": {
+          "cefr": "B1",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "agonize",
+        "pos": "verb",
+        "kept": {
+          "cefr": "B2",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      },
+      {
+        "lemma": "recite",
+        "pos": "verb",
+        "kept": {
+          "cefr": "B1",
+          "source": "cefrj-1.5"
+        },
+        "dropped": {
+          "cefr": "C1",
+          "source": "octanove-c1c2-1.0"
+        }
+      }
+    ]
+  },
+  "frequency_baseline": {
+    "description": "rank-based frequency heuristic; NOT a learned model; this is the number the trained neural model must beat",
+    "frequency_source": "Google Web Trillion Word Corpus unigram counts (norvig.com/ngrams/count_1w.txt)",
+    "band_map": {
+      "1-3000": "A1",
+      "6001-6000": "A2",
+      "12001-12000": "B1",
+      "24001-24000": "B2",
+      "48001-48000": "C1"
+    },
+    "last_band": "rank > 48000 or OOV -> C2",
+    "calibration": {
+      "method": "single scale factor on base cutoffs 1000/2000/4000/8000/16000; selected on DEV macro-F1 only; test evaluated once with frozen bands",
+      "chosen_scale": 3.0,
+      "chosen_cutoffs": [
+        3000,
+        6000,
+        12000,
+        24000,
+        48000
+      ],
+      "dev_grid": [
+        {
+          "scale": 0.5,
+          "cutoffs": [
+            500,
+            1000,
+            2000,
+            4000,
+            8000
+          ],
+          "dev_macro_f1": 0.2012,
+          "dev_accuracy": 0.2012
+        },
+        {
+          "scale": 0.75,
+          "cutoffs": [
+            750,
+            1500,
+            3000,
+            6000,
+            12000
+          ],
+          "dev_macro_f1": 0.2511,
+          "dev_accuracy": 0.2503
+        },
+        {
+          "scale": 1.0,
+          "cutoffs": [
+            1000,
+            2000,
+            4000,
+            8000,
+            16000
+          ],
+          "dev_macro_f1": 0.2836,
+          "dev_accuracy": 0.2833
+        },
+        {
+          "scale": 1.25,
+          "cutoffs": [
+            1250,
+            2500,
+            5000,
+            10000,
+            20000
+          ],
+          "dev_macro_f1": 0.3133,
+          "dev_accuracy": 0.3103
+        },
+        {
+          "scale": 1.5,
+          "cutoffs": [
+            1500,
+            3000,
+            6000,
+            12000,
+            24000
+          ],
+          "dev_macro_f1": 0.309,
+          "dev_accuracy": 0.3083
+        },
+        {
+          "scale": 1.75,
+          "cutoffs": [
+            1750,
+            3500,
+            7000,
+            14000,
+            28000
+          ],
+          "dev_macro_f1": 0.3248,
+          "dev_accuracy": 0.3213
+        },
+        {
+          "scale": 2.0,
+          "cutoffs": [
+            2000,
+            4000,
+            8000,
+            16000,
+            32000
+          ],
+          "dev_macro_f1": 0.3186,
+          "dev_accuracy": 0.3193
+        },
+        {
+          "scale": 2.5,
+          "cutoffs": [
+            2500,
+            5000,
+            10000,
+            20000,
+            40000
+          ],
+          "dev_macro_f1": 0.3229,
+          "dev_accuracy": 0.3223
+        },
+        {
+          "scale": 3.0,
+          "cutoffs": [
+            3000,
+            6000,
+            12000,
+            24000,
+            48000
+          ],
+          "dev_macro_f1": 0.3296,
+          "dev_accuracy": 0.3293
+        },
+        {
+          "scale": 3.5,
+          "cutoffs": [
+            3500,
+            7000,
+            14000,
+            28000,
+            56000
+          ],
+          "dev_macro_f1": 0.3172,
+          "dev_accuracy": 0.3203
+        },
+        {
+          "scale": 4.0,
+          "cutoffs": [
+            4000,
+            8000,
+            16000,
+            32000,
+            64000
+          ],
+          "dev_macro_f1": 0.3038,
+          "dev_accuracy": 0.3063
+        },
+        {
+          "scale": 5.0,
+          "cutoffs": [
+            5000,
+            10000,
+            20000,
+            40000,
+            80000
+          ],
+          "dev_macro_f1": 0.2741,
+          "dev_accuracy": 0.2773
+        }
+      ]
+    },
+    "phrase_rule": "max (rarest) member rank; unresolvable -> C2",
+    "generated_at": "2026-09-30T07:30:54+00:00",
+    "results": {
+      "test": {
+        "n": 994,
+        "accuracy": 0.329,
+        "macro_f1": 0.3294,
+        "within_one_level_accuracy": 0.7042,
+        "lookup_mode": {
+          "oov": 13,
+          "single": 957,
+          "phrase": 24
+        },
+        "per_class": {
+          "A1": {
+            "precision": 0.2996,
+            "recall": 0.686,
+            "f1": 0.4171,
+            "support": 121
+          },
+          "A2": {
+            "precision": 0.2143,
+            "recall": 0.2069,
+            "f1": 0.2105,
+            "support": 145
+          },
+          "B1": {
+            "precision": 0.3547,
+            "recall": 0.2552,
+            "f1": 0.2968,
+            "support": 239
+          },
+          "B2": {
+            "precision": 0.432,
+            "recall": 0.2561,
+            "f1": 0.3216,
+            "support": 285
+          },
+          "C1": {
+            "precision": 0.2544,
+            "recall": 0.2661,
+            "f1": 0.2601,
+            "support": 109
+          },
+          "C2": {
+            "precision": 0.418,
+            "recall": 0.5368,
+            "f1": 0.47,
+            "support": 95
+          }
+        },
+        "confusion_gold_rows": {
+          "A1": {
+            "A1": 83,
+            "A2": 19,
+            "B1": 14,
+            "B2": 3,
+            "C1": 1,
+            "C2": 1
+          },
+          "A2": {
+            "A1": 74,
+            "A2": 30,
+            "B1": 21,
+            "B2": 15,
+            "C1": 4,
+            "C2": 1
+          },
+          "B1": {
+            "A1": 69,
+            "A2": 45,
+            "B1": 61,
+            "B2": 39,
+            "C1": 17,
+            "C2": 8
+          },
+          "B2": {
+            "A1": 43,
+            "A2": 41,
+            "B1": 57,
+            "B2": 73,
+            "C1": 38,
+            "C2": 33
+          },
+          "C1": {
+            "A1": 7,
+            "A2": 4,
+            "B1": 14,
+            "B2": 27,
+            "C1": 29,
+            "C2": 28
+          },
+          "C2": {
+            "A1": 1,
+            "A2": 1,
+            "B1": 5,
+            "B2": 12,
+            "C1": 25,
+            "C2": 51
+          }
+        }
+      },
+      "dev": {
+        "n": 999,
+        "accuracy": 0.3293,
+        "macro_f1": 0.3296,
+        "within_one_level_accuracy": 0.7277,
+        "lookup_mode": {
+          "single": 968,
+          "phrase": 21,
+          "oov": 10
+        },
+        "per_class": {
+          "A1": {
+            "precision": 0.3487,
+            "recall": 0.7521,
+            "f1": 0.4764,
+            "support": 121
+          },
+          "A2": {
+            "precision": 0.15,
+            "recall": 0.1633,
+            "f1": 0.1564,
+            "support": 147
+          },
+          "B1": {
+            "precision": 0.3737,
+            "recall": 0.2898,
+            "f1": 0.3264,
+            "support": 245
+          },
+          "B2": {
+            "precision": 0.4085,
+            "recall": 0.2351,
+            "f1": 0.2984,
+            "support": 285
+          },
+          "C1": {
+            "precision": 0.2432,
+            "recall": 0.2547,
+            "f1": 0.2488,
+            "support": 106
+          },
+          "C2": {
+            "precision": 0.4336,
+            "recall": 0.5158,
+            "f1": 0.4712,
+            "support": 95
+          }
+        },
+        "confusion_gold_rows": {
+          "A1": {
+            "A1": 91,
+            "A2": 20,
+            "B1": 6,
+            "B2": 3,
+            "C1": 1,
+            "C2": 0
+          },
+          "A2": {
+            "A1": 72,
+            "A2": 24,
+            "B1": 31,
+            "B2": 17,
+            "C1": 2,
+            "C2": 1
+          },
+          "B1": {
+            "A1": 63,
+            "A2": 53,
+            "B1": 71,
+            "B2": 38,
+            "C1": 14,
+            "C2": 6
+          },
+          "B2": {
+            "A1": 32,
+            "A2": 47,
+            "B1": 64,
+            "B2": 67,
+            "C1": 43,
+            "C2": 32
+          },
+          "C1": {
+            "A1": 3,
+            "A2": 14,
+            "B1": 9,
+            "B2": 28,
+            "C1": 27,
+            "C2": 25
+          },
+          "C2": {
+            "A1": 0,
+            "A2": 2,
+            "B1": 9,
+            "B2": 11,
+            "C1": 24,
+            "C2": 49
+          }
+        }
+      },
+      "train": {
+        "n": 7990,
+        "accuracy": 0.3189,
+        "macro_f1": 0.3196,
+        "within_one_level_accuracy": 0.7096,
+        "lookup_mode": {
+          "oov": 127,
+          "single": 7677,
+          "phrase": 186
+        },
+        "per_class": {
+          "A1": {
+            "precision": 0.3145,
+            "recall": 0.6983,
+            "f1": 0.4337,
+            "support": 948
+          },
+          "A2": {
+            "precision": 0.2012,
+            "recall": 0.2096,
+            "f1": 0.2053,
+            "support": 1150
+          },
+          "B1": {
+            "precision": 0.3477,
+            "recall": 0.2424,
+            "f1": 0.2856,
+            "support": 1997
+          },
+          "B2": {
+            "precision": 0.4027,
+            "recall": 0.2441,
+            "f1": 0.304,
+            "support": 2282
+          },
+          "C1": {
+            "precision": 0.2195,
+            "recall": 0.2441,
+            "f1": 0.2312,
+            "support": 848
+          },
+          "C2": {
+            "precision": 0.4097,
+            "recall": 0.519,
+            "f1": 0.4579,
+            "support": 765
+          }
+        },
+        "confusion_gold_rows": {
+          "A1": {
+            "A1": 662,
+            "A2": 152,
+            "B1": 84,
+            "B2": 34,
+            "C1": 6,
+            "C2": 10
+          },
+          "A2": {
+            "A1": 538,
+            "A2": 241,
+            "B1": 195,
+            "B2": 122,
+            "C1": 34,
+            "C2": 20
+          },
+          "B1": {
+            "A1": 549,
+            "A2": 424,
+            "B1": 484,
+            "B2": 344,
+            "C1": 139,
+            "C2": 57
+          },
+          "B2": {
+            "A1": 324,
+            "A2": 315,
+            "B1": 473,
+            "B2": 557,
+            "C1": 373,
+            "C2": 240
+          },
+          "C1": {
+            "A1": 28,
+            "A2": 53,
+            "B1": 121,
+            "B2": 194,
+            "C1": 207,
+            "C2": 245
+          },
+          "C2": {
+            "A1": 4,
+            "A2": 13,
+            "B1": 35,
+            "B2": 132,
+            "C1": 184,
+            "C2": 397
+          }
+        }
+      },
+      "all": {
+        "n": 9983,
+        "accuracy": 0.3209,
+        "macro_f1": 0.3215,
+        "within_one_level_accuracy": 0.7109,
+        "lookup_mode": {
+          "oov": 150,
+          "single": 9602,
+          "phrase": 231
+        },
+        "per_class": {
+          "A1": {
+            "precision": 0.3163,
+            "recall": 0.7025,
+            "f1": 0.4362,
+            "support": 1190
+          },
+          "A2": {
+            "precision": 0.1969,
+            "recall": 0.2046,
+            "f1": 0.2007,
+            "support": 1442
+          },
+          "B1": {
+            "precision": 0.3512,
+            "recall": 0.2483,
+            "f1": 0.2909,
+            "support": 2481
+          },
+          "B2": {
+            "precision": 0.4062,
+            "recall": 0.2444,
+            "f1": 0.3052,
+            "support": 2852
+          },
+          "C1": {
+            "precision": 0.2252,
+            "recall": 0.2474,
+            "f1": 0.2358,
+            "support": 1063
+          },
+          "C2": {
+            "precision": 0.4128,
+            "recall": 0.5204,
+            "f1": 0.4604,
+            "support": 955
+          }
+        },
+        "confusion_gold_rows": {
+          "A1": {
+            "A1": 836,
+            "A2": 191,
+            "B1": 104,
+            "B2": 40,
+            "C1": 8,
+            "C2": 11
+          },
+          "A2": {
+            "A1": 684,
+            "A2": 295,
+            "B1": 247,
+            "B2": 154,
+            "C1": 40,
+            "C2": 22
+          },
+          "B1": {
+            "A1": 681,
+            "A2": 522,
+            "B1": 616,
+            "B2": 421,
+            "C1": 170,
+            "C2": 71
+          },
+          "B2": {
+            "A1": 399,
+            "A2": 403,
+            "B1": 594,
+            "B2": 697,
+            "C1": 454,
+            "C2": 305
+          },
+          "C1": {
+            "A1": 38,
+            "A2": 71,
+            "B1": 144,
+            "B2": 249,
+            "C1": 263,
+            "C2": 298
+          },
+          "C2": {
+            "A1": 5,
+            "A2": 16,
+            "B1": 49,
+            "B2": 155,
+            "C1": 233,
+            "C2": 497
+          }
+        }
+      }
+    }
+  },
+  "neural_model": {
+    "architecture": "distilroberta-base + 6-class head (82.1M params)",
+    "training": {
+      "batch": 32,
+      "epochs": 3,
+      "lr": 2e-05,
+      "warmup": 0.06,
+      "weight_decay": 0.01,
+      "seed": 42,
+      "max_len": 128,
+      "selection": "dev context-mode macro-F1",
+      "best": {
+        "score": 0.4194,
+        "epoch": 2
+      }
+    },
+    "train_examples": 44351,
+    "dev": {
+      "context": {
+        "n": 3783,
+        "accuracy": 0.4145,
+        "macro_f1": 0.4194,
+        "within_one_level_accuracy": 0.8179,
+        "per_class": {
+          "A1": {
+            "precision": 0.6004,
+            "recall": 0.5868,
+            "f1": 0.5935,
+            "support": 484
+          },
+          "A2": {
+            "precision": 0.3395,
+            "recall": 0.3418,
+            "f1": 0.3407,
+            "support": 588
+          },
+          "B1": {
+            "precision": 0.3671,
+            "recall": 0.4439,
+            "f1": 0.4019,
+            "support": 971
+          },
+          "B2": {
+            "precision": 0.429,
+            "recall": 0.3996,
+            "f1": 0.4138,
+            "support": 1096
+          },
+          "C1": {
+            "precision": 0.3133,
+            "recall": 0.2849,
+            "f1": 0.2984,
+            "support": 365
+          },
+          "C2": {
+            "precision": 0.5759,
+            "recall": 0.3943,
+            "f1": 0.4681,
+            "support": 279
+          }
+        }
+      },
+      "word_only": {
+        "n": 999,
+        "accuracy": 0.3894,
+        "macro_f1": 0.3915,
+        "within_one_level_accuracy": 0.7828,
+        "per_class": {
+          "A1": {
+            "precision": 0.5913,
+            "recall": 0.562,
+            "f1": 0.5763,
+            "support": 121
+          },
+          "A2": {
+            "precision": 0.3459,
+            "recall": 0.3129,
+            "f1": 0.3286,
+            "support": 147
+          },
+          "B1": {
+            "precision": 0.3608,
+            "recall": 0.3755,
+            "f1": 0.368,
+            "support": 245
+          },
+          "B2": {
+            "precision": 0.3903,
+            "recall": 0.3684,
+            "f1": 0.3791,
+            "support": 285
+          },
+          "C1": {
+            "precision": 0.2625,
+            "recall": 0.1981,
+            "f1": 0.2258,
+            "support": 106
+          },
+          "C2": {
+            "precision": 0.3878,
+            "recall": 0.6,
+            "f1": 0.4711,
+            "support": 95
+          }
+        }
+      }
+    },
+    "test": {
+      "context": {
+        "n": 3749,
+        "accuracy": 0.4241,
+        "macro_f1": 0.4151,
+        "within_one_level_accuracy": 0.8642,
+        "per_class": {
+          "A1": {
+            "precision": 0.6212,
+            "recall": 0.6341,
+            "f1": 0.6276,
+            "support": 481
+          },
+          "A2": {
+            "precision": 0.3653,
+            "recall": 0.3414,
+            "f1": 0.3529,
+            "support": 580
+          },
+          "B1": {
+            "precision": 0.3649,
+            "recall": 0.4599,
+            "f1": 0.4069,
+            "support": 948
+          },
+          "B2": {
+            "precision": 0.4667,
+            "recall": 0.4227,
+            "f1": 0.4436,
+            "support": 1093
+          },
+          "C1": {
+            "precision": 0.3077,
+            "recall": 0.273,
+            "f1": 0.2893,
+            "support": 381
+          },
+          "C2": {
+            "precision": 0.4404,
+            "recall": 0.3195,
+            "f1": 0.3704,
+            "support": 266
+          }
+        },
+        "examples": 3749,
+        "seconds": 19.95
+      },
+      "word_only": {
+        "n": 994,
+        "accuracy": 0.4245,
+        "macro_f1": 0.425,
+        "within_one_level_accuracy": 0.8089,
+        "per_class": {
+          "A1": {
+            "precision": 0.6364,
+            "recall": 0.6364,
+            "f1": 0.6364,
+            "support": 121
+          },
+          "A2": {
+            "precision": 0.3846,
+            "recall": 0.3103,
+            "f1": 0.3435,
+            "support": 145
+          },
+          "B1": {
+            "precision": 0.3612,
+            "recall": 0.3975,
+            "f1": 0.3785,
+            "support": 239
+          },
+          "B2": {
+            "precision": 0.4552,
+            "recall": 0.4281,
+            "f1": 0.4412,
+            "support": 285
+          },
+          "C1": {
+            "precision": 0.321,
+            "recall": 0.2385,
+            "f1": 0.2737,
+            "support": 109
+          },
+          "C2": {
+            "precision": 0.3958,
+            "recall": 0.6,
+            "f1": 0.477,
+            "support": 95
+          }
+        },
+        "examples": 994,
+        "seconds": 0.95
+      }
+    },
+    "vs_frequency_baseline": {
+      "word_only_accuracy_delta": 0.0955,
+      "word_only_macro_f1_delta": 0.0956,
+      "baseline_accuracy": 0.329,
+      "baseline_macro_f1": 0.3294,
+      "comparison_note": "same test split, same label set; baseline = frequency bands (rank heuristic, dev-calibrated); neural word_only mode never sees the sentence — fair like-for-like"
+    },
+    "evaluated_at": "2026-09-30T10:08:20+00:00"
+  }
+}
